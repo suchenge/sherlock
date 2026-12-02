@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip show *)",
+      "Bash(pip install *)",
+      "Bash(pandoc --version)",
+      "Bash(brew install *)",
+      "Bash(python3 *)",
+      "Bash(pip3 --version)",
+      "Bash(pip3 show *)",
+      "Bash(curl -sL -A 'Mozilla/5.0 \\(Macintosh; Intel Mac OS X 10_15_7\\) AppleWebKit/537.36 \\(KHTML, like Gecko\\) Chrome/125.0.0.0 Safari/537.36' 'http://www.yuetingba.cn/book/detail/3a0a7236-b90b-23b3-01d1-34875a386afb/200' -o /tmp/yuetingba_p2.html)",
+      "Read(//tmp/**)",
+      "Bash(curl -sL -A 'Mozilla/5.0 \\(Macintosh; Intel Mac OS X 10_15_7\\) AppleWebKit/537.36 \\(KHTML, like Gecko\\) Chrome/125.0.0.0 Safari/537.36' 'http://www.yuetingba.cn/book/detail/3a073e9a-7a41-3eab-e915-8316e1997373/0' -o /tmp/yt_new.html)",
+      "Bash(curl -sL -A 'Mozilla/5.0 \\(Macintosh; Intel Mac OS X 10_15_7\\) AppleWebKit/537.36 \\(KHTML, like Gecko\\) Chrome/125.0.0.0 Safari/537.36' 'http://www.yuetingba.cn/book/detail/3a073e9a-7a41-3eab-e915-8316e1997373/200' -o /tmp/yt_new2.html)"
+    ]
+  }
+}

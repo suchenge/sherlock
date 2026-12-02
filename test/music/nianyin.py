@@ -157,7 +157,7 @@ def download_story(main_url):
 
 if __name__ == '__main__':
     urls = [
-        'https://www.nianyin.com/wenxuemingzhu/1488.html'
+        'https://www.nianyin.com/tuilixuanyi/2038.html'
     ]
 
     TaskPool.set_count(10)
